@@ -24,9 +24,12 @@ class Settings(BaseSettings):
     rrf_k: int = 60
     refusal_threshold: float = 0.35
 
-    openai_api_key: str | None = None
-    llm_model: str = "gpt-4o-mini"
-    use_mock_llm: bool = True
+    # Groq + LangChain
+    groq_api_key: str | None = None
+    llm_model: str = "llama-3.3-70b-versatile"
+    llm_temperature: float = 0.1
+    llm_max_tokens: int = 700
+    use_mock_llm: bool = False
 
     api_host: str = "0.0.0.0"
     api_port: int = 8000

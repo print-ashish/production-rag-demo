@@ -7,6 +7,7 @@ import re
 from dataclasses import dataclass, field
 
 from configs.settings import settings
+from generation.llm import llm_enabled
 from retrieval.reranker import ScoredChunk
 
 
@@ -106,26 +107,18 @@ def generate_answer(
 
     context = _format_context(scored_chunks)
 
-    if settings.use_mock_llm or not settings.openai_api_key:
-        answer_text = _mock_answer(question, scored_chunks)
-    else:
+    if llm_enabled():
         try:
-            from openai import OpenAI
+            from generation.llm import chat_completion
 
-            client = OpenAI(api_key=settings.openai_api_key)
-            response = client.chat.completions.create(
-                model=settings.llm_model,
-                messages=[
+            answer_text = chat_completion(
+                [
                     {"role": "system", "content": SYSTEM_PROMPT},
-                    {
-                        "role": "user",
-                        "content": f"Context:\n{context}\n\nQuestion: {question}",
-                    },
+                    {"role": "user", "content": f"Context:\n{context}\n\nQuestion: {question}"},
                 ],
                 temperature=0.1,
-                max_tokens=600,
+                max_tokens=700,
             )
-            answer_text = response.choices[0].message.content.strip()
         except Exception as exc:
             answer_text = _mock_answer(question, scored_chunks)
             return AnswerResult(
@@ -135,6 +128,8 @@ def generate_answer(
                 refused=False,
                 metadata={"llm_fallback": str(exc)},
             )
+    else:
+        answer_text = _mock_answer(question, scored_chunks)
 
     return AnswerResult(
         answer=answer_text,

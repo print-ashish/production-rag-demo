@@ -6,6 +6,7 @@ import uuid
 from dataclasses import dataclass, field
 
 from configs.settings import settings
+from generation.llm import llm_enabled
 
 
 @dataclass
@@ -40,15 +41,13 @@ def rewrite_query(question: str, history: list[Message]) -> str:
     if not history:
         return question
 
-    if settings.openai_api_key and not settings.use_mock_llm:
+    if llm_enabled():
         try:
-            from openai import OpenAI
+            from generation.llm import chat_completion
 
-            client = OpenAI(api_key=settings.openai_api_key)
             context = "\n".join(f"{m.role}: {m.content}" for m in history[-6:])
-            response = client.chat.completions.create(
-                model=settings.llm_model,
-                messages=[
+            rewritten = chat_completion(
+                [
                     {
                         "role": "system",
                         "content": (
@@ -62,7 +61,6 @@ def rewrite_query(question: str, history: list[Message]) -> str:
                 temperature=0,
                 max_tokens=150,
             )
-            rewritten = response.choices[0].message.content.strip()
             if rewritten:
                 return rewritten
         except Exception:

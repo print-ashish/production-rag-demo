@@ -1,0 +1,13 @@
+[server]
+# Avoid Streamlit scanning transformers/torchvision modules (sentence-transformers dep)
+fileWatcherType = "poll"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#2563eb"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+font = "sans serif"

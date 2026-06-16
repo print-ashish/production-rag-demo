@@ -125,8 +125,9 @@ rag-demo/
 
 | Variable | Default | Description |
 |----------|---------|-------------|
-| `OPENAI_API_KEY` | — | Enables LLM answers and smart query rewrite |
-| `USE_MOCK_LLM` | `true` | Extractive fallback without API key |
+| `GROQ_API_KEY` | — | Groq API key for LangChain ChatGroq |
+| `LLM_MODEL` | `llama-3.3-70b-versatile` | Groq model name |
+| `USE_MOCK_LLM` | `false` | Extractive fallback without Groq |
 | `REFUSAL_THRESHOLD` | `0.35` | Min confidence to answer |
 | `EMBEDDING_MODEL` | `all-MiniLM-L6-v2` | Sentence-transformers model |
 | `RERANKER_MODEL` | `cross-encoder/ms-marco-MiniLM-L-6-v2` | Reranker model |
@@ -134,6 +135,6 @@ rag-demo/
 ## Future Work
 
 - Migrate vector store to Qdrant (docker-compose included)
-- RAGAS LLM-based faithfulness metrics with OpenAI key
+- RAGAS LLM-based faithfulness metrics with Groq
 - Incremental re-index webhook on doc updates
 - Query router (factual vs comparison vs summarization)
