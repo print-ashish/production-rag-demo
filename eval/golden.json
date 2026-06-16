@@ -1,0 +1,287 @@
+[
+  {
+    "id": "q01",
+    "question": "What error code is returned when the API key is invalid?",
+    "expected_doc_ids": ["cf-api-reference", "cf-troubleshooting"],
+    "category": "keyword",
+    "out_of_scope": false
+  },
+  {
+    "id": "q02",
+    "question": "ERR-AUTH-401",
+    "expected_doc_ids": ["cf-api-reference", "cf-troubleshooting"],
+    "category": "keyword",
+    "out_of_scope": false
+  },
+  {
+    "id": "q03",
+    "question": "How do I fix ERR-EXEC-503?",
+    "expected_doc_ids": ["cf-troubleshooting", "cf-api-reference"],
+    "category": "troubleshooting",
+    "out_of_scope": false
+  },
+  {
+    "id": "q04",
+    "question": "What is the free tier pipeline limit?",
+    "expected_doc_ids": ["cf-getting-started", "cf-billing-faq"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q05",
+    "question": "How much does Pro plan cost?",
+    "expected_doc_ids": ["cf-billing-faq"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q06",
+    "question": "What SKU should procurement use for annual Pro?",
+    "expected_doc_ids": ["cf-billing-faq"],
+    "category": "keyword",
+    "out_of_scope": false
+  },
+  {
+    "id": "q07",
+    "question": "How do I authenticate API requests?",
+    "expected_doc_ids": ["cf-api-reference"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q08",
+    "question": "What webhook signature header does CloudFlow use?",
+    "expected_doc_ids": ["cf-api-reference", "cf-release-notes"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q09",
+    "question": "Compare Free and Pro execution limits",
+    "expected_doc_ids": ["cf-getting-started", "cf-billing-faq"],
+    "category": "multi_hop",
+    "out_of_scope": false
+  },
+  {
+    "id": "q10",
+    "question": "What certifications does CloudFlow have?",
+    "expected_doc_ids": ["cf-security"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q11",
+    "question": "How do I set up Slack integration?",
+    "expected_doc_ids": ["cf-integrations"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q12",
+    "question": "When was Zapier deprecated?",
+    "expected_doc_ids": ["cf-integrations"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q13",
+    "question": "What is the API v1 sunset date?",
+    "expected_doc_ids": ["cf-release-notes"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q14",
+    "question": "pipeline not triggering",
+    "expected_doc_ids": ["cf-troubleshooting"],
+    "category": "vague",
+    "out_of_scope": false
+  },
+  {
+    "id": "q15",
+    "question": "How long are execution logs retained on free tier?",
+    "expected_doc_ids": ["cf-getting-started", "cf-troubleshooting"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q16",
+    "question": "What roles exist in workspace RBAC?",
+    "expected_doc_ids": ["cf-security"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q17",
+    "question": "How do I rotate API keys?",
+    "expected_doc_ids": ["cf-admin-guide"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q18",
+    "question": "What is the refund policy for Pro?",
+    "expected_doc_ids": ["cf-billing-faq"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q19",
+    "question": "How do I deploy a pipeline from GitHub Actions?",
+    "expected_doc_ids": ["cf-integrations"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q20",
+    "question": "What causes ERR-PIPE-422?",
+    "expected_doc_ids": ["cf-api-reference", "cf-troubleshooting"],
+    "category": "troubleshooting",
+    "out_of_scope": false
+  },
+  {
+    "id": "q21",
+    "question": "What is the rate limit on Pro plan?",
+    "expected_doc_ids": ["cf-api-reference"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q22",
+    "question": "Does CloudFlow support EU data residency?",
+    "expected_doc_ids": ["cf-security", "cf-release-notes"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q23",
+    "question": "What changed in v2.8.0?",
+    "expected_doc_ids": ["cf-release-notes"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q24",
+    "question": "How do I reference secrets in a pipeline?",
+    "expected_doc_ids": ["cf-admin-guide"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q25",
+    "question": "What is the parental leave policy?",
+    "expected_doc_ids": ["cf-hr-policies"],
+    "category": "acl_hr",
+    "acl_tags": ["hr"],
+    "out_of_scope": false
+  },
+  {
+    "id": "q26",
+    "question": "What is the on-call escalation procedure?",
+    "expected_doc_ids": ["cf-eng-runbook"],
+    "category": "acl_engineering",
+    "acl_tags": ["engineering"],
+    "out_of_scope": false
+  },
+  {
+    "id": "q27",
+    "question": "How do I manually scale execution workers?",
+    "expected_doc_ids": ["cf-eng-runbook"],
+    "category": "acl_engineering",
+    "acl_tags": ["engineering"],
+    "out_of_scope": false
+  },
+  {
+    "id": "q28",
+    "question": "What is the weather in Tokyo?",
+    "expected_doc_ids": [],
+    "category": "out_of_scope",
+    "out_of_scope": true
+  },
+  {
+    "id": "q29",
+    "question": "Who won the 2020 World Series?",
+    "expected_doc_ids": [],
+    "category": "out_of_scope",
+    "out_of_scope": true
+  },
+  {
+    "id": "q30",
+    "question": "cf deploy comand not workng",
+    "expected_doc_ids": ["cf-getting-started", "cf-troubleshooting"],
+    "category": "typo",
+    "out_of_scope": false
+  },
+  {
+    "id": "q31",
+    "question": "What integration limit applies to Free tier?",
+    "expected_doc_ids": ["cf-integrations"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q32",
+    "question": "How is webhook payload signed?",
+    "expected_doc_ids": ["cf-api-reference", "cf-security"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q33",
+    "question": "What happens when I downgrade from Pro to Free?",
+    "expected_doc_ids": ["cf-billing-faq"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q34",
+    "question": "What is KI-2847?",
+    "expected_doc_ids": ["cf-release-notes"],
+    "category": "keyword",
+    "out_of_scope": false
+  },
+  {
+    "id": "q35",
+    "question": "How do I export all pipelines?",
+    "expected_doc_ids": ["cf-admin-guide"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q36",
+    "question": "What encryption is used at rest?",
+    "expected_doc_ids": ["cf-security"],
+    "category": "factual",
+    "out_of_scope": false
+  },
+  {
+    "id": "q37",
+    "question": "Tell me about it",
+    "expected_doc_ids": [],
+    "category": "vague",
+    "out_of_scope": false,
+    "needs_context": true
+  },
+  {
+    "id": "q38",
+    "question": "What is the equipment stipend?",
+    "expected_doc_ids": ["cf-hr-policies"],
+    "category": "acl_hr",
+    "acl_tags": ["hr"],
+    "out_of_scope": false
+  },
+  {
+    "id": "q39",
+    "question": "Compare ERR-EXEC-503 customer fix vs internal root cause",
+    "expected_doc_ids": ["cf-troubleshooting", "cf-eng-runbook"],
+    "category": "multi_hop",
+    "out_of_scope": false
+  },
+  {
+    "id": "q40",
+    "question": "What CLI command validates pipeline schema?",
+    "expected_doc_ids": ["cf-troubleshooting", "cf-release-notes"],
+    "category": "keyword",
+    "out_of_scope": false
+  }
+]

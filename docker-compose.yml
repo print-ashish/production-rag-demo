@@ -1,0 +1,17 @@
+version: "3.8"
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.1
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    profiles:
+      - optional
+
+volumes:
+  qdrant_data:
+
+# Note: this demo uses an in-process numpy + BM25 index by default (no Docker required).
+# Qdrant is included for future migration to a production vector DB.

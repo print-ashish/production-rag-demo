@@ -1,0 +1,2802 @@
+[
+  {
+    "chunk_id": "00b8b1f2d1987e32",
+    "doc_id": "cf-admin-guide",
+    "text": "## Introduction\n\n# CloudFlow Admin Guide\n\n**doc_id:** cf-admin-guide  \n**updated_at:** 2025-08-15  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "b0911f5e261742b6",
+    "doc_id": "cf-admin-guide",
+    "text": "# CloudFlow Admin Guide\n\n**doc_id:** cf-admin-guide  \n**updated_at:** 2025-08-15  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "00b8b1f2d1987e32",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "b748a16a8fe2b019",
+    "doc_id": "cf-admin-guide",
+    "text": "## Member Management\n\nInvite members via **Settings \u2192 Team \u2192 Invite**. Invites expire after 7 days. Remove members instantly; their API keys are revoked on removal.",
+    "section": "Member Management",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "8fc2e4da06c05989",
+    "doc_id": "cf-admin-guide",
+    "text": "Invite members via **Settings \u2192 Team \u2192 Invite**. Invites expire after 7 days. Remove members instantly; their API keys are revoked on removal.",
+    "section": "Member Management",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "b748a16a8fe2b019",
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "707f5e586e15fafd",
+    "doc_id": "cf-admin-guide",
+    "text": "## API Key Rotation\n\nBest practice: rotate keys every 90 days. CloudFlow sends reminder emails at 75 and 89 days. Old keys grace period: 24 hours after rotation when using **Rotate with overlap** option.",
+    "section": "API Key Rotation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 34,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "d8f12ce115855571",
+    "doc_id": "cf-admin-guide",
+    "text": "Best practice: rotate keys every 90 days. CloudFlow sends reminder emails at 75 and 89 days. Old keys grace period: 24 hours after rotation when using **Rotate with overlap** option.",
+    "section": "API Key Rotation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "707f5e586e15fafd",
+    "token_estimate": 30,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "070030df22733470",
+    "doc_id": "cf-admin-guide",
+    "text": "## Workspace Settings\n\n- **Name**: Display only; does not affect URLs\n- **Slug**: Used in webhook URLs; immutable after creation\n- **Default region**: Applies to new pipelines",
+    "section": "Workspace Settings",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 27,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "460cc9efe13e4f99",
+    "doc_id": "cf-admin-guide",
+    "text": "- **Name**: Display only; does not affect URLs\n- **Slug**: Used in webhook URLs; immutable after creation\n- **Default region**: Applies to new pipelines",
+    "section": "Workspace Settings",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "070030df22733470",
+    "token_estimate": 24,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "6ec03f24f3f222cf",
+    "doc_id": "cf-admin-guide",
+    "text": "## IP Allowlist\n\nOptional workspace-wide allowlist for API and webhook ingress. Changes propagate within 60 seconds.",
+    "section": "IP Allowlist",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "2e21decd3d4e1e1f",
+    "doc_id": "cf-admin-guide",
+    "text": "Optional workspace-wide allowlist for API and webhook ingress. Changes propagate within 60 seconds.",
+    "section": "IP Allowlist",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "6ec03f24f3f222cf",
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "1aa9ce87fe10d1b4",
+    "doc_id": "cf-admin-guide",
+    "text": "## Environment Variables\n\nStore secrets in **Settings \u2192 Secrets**. Reference in pipelines as `${secrets.MY_KEY}`. Secrets are encrypted and never returned in API list responses (only names shown).",
+    "section": "Environment Variables",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 27,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "3edf6c7b23b34014",
+    "doc_id": "cf-admin-guide",
+    "text": "Store secrets in **Settings \u2192 Secrets**. Reference in pipelines as `${secrets.MY_KEY}`. Secrets are encrypted and never returned in API list responses (only names shown).",
+    "section": "Environment Variables",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "1aa9ce87fe10d1b4",
+    "token_estimate": 24,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "f7d7fe30ef91f891",
+    "doc_id": "cf-admin-guide",
+    "text": "## Backup and Export\n\nExport all pipeline definitions: `cf export --workspace <id> --output backup.zip`. Recommended before major refactors or downgrades.",
+    "section": "Backup and Export",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 20,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "97be492862e83565",
+    "doc_id": "cf-admin-guide",
+    "text": "Export all pipeline definitions: `cf export --workspace <id> --output backup.zip`. Recommended before major refactors or downgrades.",
+    "section": "Backup and Export",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "f7d7fe30ef91f891",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "d04abe0da8d5fdf0",
+    "doc_id": "cf-admin-guide",
+    "text": "## Monitoring Dashboard\n\nBuilt-in dashboard shows:\n- Execution success rate (24h / 7d)\n- P95 latency by pipeline\n- Error breakdown by error code\n\nSet alerts on **ERR-EXEC-503** rate > 5% over 15 minutes.",
+    "section": "Monitoring Dashboard",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 34,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "6b4e2ce62d5b76ab",
+    "doc_id": "cf-admin-guide",
+    "text": "Built-in dashboard shows:\n- Execution success rate (24h / 7d)\n- P95 latency by pipeline\n- Error breakdown by error code\n\nSet alerts on **ERR-EXEC-503** rate > 5% over 15 minutes.",
+    "section": "Monitoring Dashboard",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "d04abe0da8d5fdf0",
+    "token_estimate": 31,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "92f499681bfc08da",
+    "doc_id": "cf-admin-guide",
+    "text": "## Compliance Mode\n\nBusiness feature: disables public webhook URLs, enforces MFA, restricts API key scopes to read/write separation.",
+    "section": "Compliance Mode",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow Admin Guide"
+    }
+  },
+  {
+    "chunk_id": "ede28df3abf13d2d",
+    "doc_id": "cf-admin-guide",
+    "text": "Business feature: disables public webhook URLs, enforces MFA, restricts API key scopes to read/write separation.",
+    "section": "Compliance Mode",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\admin-guide.md",
+    "updated_at": "2025-08-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "92f499681bfc08da",
+    "token_estimate": 15,
+    "metadata": {
+      "title": "CloudFlow Admin Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "ddc1e0ecdfd51b3b",
+    "doc_id": "cf-api-reference",
+    "text": "## Introduction\n\n# CloudFlow API Reference\n\n**doc_id:** cf-api-reference  \n**updated_at:** 2025-12-15  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "2f0ecc6ca48e0b87",
+    "doc_id": "cf-api-reference",
+    "text": "# CloudFlow API Reference\n\n**doc_id:** cf-api-reference  \n**updated_at:** 2025-12-15  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "ddc1e0ecdfd51b3b",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "de866118ab48e130",
+    "doc_id": "cf-api-reference",
+    "text": "## Authentication\n\nAll API requests require a Bearer token in the `Authorization` header:\n\n```\nAuthorization: Bearer cf_live_xxxxxxxx\n```\n\nAPI keys are scoped: `read`, `write`, `admin`. Write scope is required for pipeline deploy and execution triggers.",
+    "section": "Authentication",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 35,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "1c2644757d7b76e9",
+    "doc_id": "cf-api-reference",
+    "text": "All API requests require a Bearer token in the `Authorization` header:\n\n```\nAuthorization: Bearer cf_live_xxxxxxxx\n```\n\nAPI keys are scoped: `read`, `write`, `admin`. Write scope is required for pipeline deploy and execution triggers.",
+    "section": "Authentication",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "de866118ab48e130",
+    "token_estimate": 33,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "a3088f7ed49d56da",
+    "doc_id": "cf-api-reference",
+    "text": "## Base URL\n\nProduction: `https://api.cloudflow.io/v2`",
+    "section": "Base URL",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 5,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "8972bfe7c8d5578d",
+    "doc_id": "cf-api-reference",
+    "text": "Production: `https://api.cloudflow.io/v2`",
+    "section": "Base URL",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "a3088f7ed49d56da",
+    "token_estimate": 2,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "7725a5074f61ddbf",
+    "doc_id": "cf-api-reference",
+    "text": "## Pipelines\n\n### List Pipelines\n\n`GET /pipelines`\n\nQuery params: `workspace_id` (required), `status` (optional: active|archived)\n\nResponse 200:\n\n```json\n{\n  \"pipelines\": [\n    {\"id\": \"pl_abc123\", \"name\": \"order-sync\", \"status\": \"active\", \"version\": 4}\n  ]\n}\n```\n\n### Deploy Pipeline\n\n`POST /pipelines/deploy`\n\nBody: YAML or JSON pipeline definition. Returns `deployment_id` on success.\n\nError codes:\n- **ERR-AUTH-401**: Invalid or expired API key\n- **ERR-PIPE-422**: Invalid pipeline schema (missing trigger or actions)\n- **ERR-QUOTA-429**: Free tier pipeline limit exceeded",
+    "section": "Pipelines",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 71,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "6fb6b62ac912af03",
+    "doc_id": "cf-api-reference",
+    "text": "### List Pipelines\n\n`GET /pipelines`\n\nQuery params: `workspace_id` (required), `status` (optional: active|archived)\n\nResponse 200:\n\n```json\n{\n  \"pipelines\": [\n    {\"id\": \"pl_abc123\", \"name\": \"order-sync\", \"status\": \"active\", \"version\": 4}\n  ]\n}\n```\n\n### Deploy Pipeline\n\n`POST /pipelines/deploy`\n\nBody: YAML or JSON pipeline definition. Returns `deployment_id` on success.\n\nError codes:\n- **ERR-AUTH-401**: Invalid or expired API key\n- **ERR-PIPE-422**: Invalid pipeline schema (missing trigger or actions)\n- **ERR-QUOTA-429**: Free tier pipeline limit exceeded",
+    "section": "Pipelines",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "7725a5074f61ddbf",
+    "token_estimate": 69,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "bbbc5b3c7772bfd0",
+    "doc_id": "cf-api-reference",
+    "text": "## Executions\n\n### Trigger Execution\n\n`POST /executions`\n\nBody: `{\"pipeline_id\": \"pl_abc123\", \"payload\": {...}}`\n\nReturns execution ID `ex_xxxxxxxx`. Poll status via `GET /executions/{id}`.\n\nExecution statuses: `queued`, `running`, `succeeded`, `failed`, `cancelled`.\n\n### Error Code ERR-EXEC-503\n\nReturned when the execution worker pool is saturated. Retry with exponential backoff starting at 2 seconds. Max recommended retries: 5.",
+    "section": "Executions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 52,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "bc39fdb4988b7c4e",
+    "doc_id": "cf-api-reference",
+    "text": "### Trigger Execution\n\n`POST /executions`\n\nBody: `{\"pipeline_id\": \"pl_abc123\", \"payload\": {...}}`\n\nReturns execution ID `ex_xxxxxxxx`. Poll status via `GET /executions/{id}`.\n\nExecution statuses: `queued`, `running`, `succeeded`, `failed`, `cancelled`.\n\n### Error Code ERR-EXEC-503\n\nReturned when the execution worker pool is saturated. Retry with exponential backoff starting at 2 seconds. Max recommended retries: 5.",
+    "section": "Executions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "bbbc5b3c7772bfd0",
+    "token_estimate": 50,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "cd14aa39aedd1cbb",
+    "doc_id": "cf-api-reference",
+    "text": "## Webhooks\n\nCloudFlow signs webhook payloads with HMAC-SHA256. Header: `X-CloudFlow-Signature`.\n\nVerify using your workspace webhook secret from **Settings \u2192 Webhooks**.",
+    "section": "Webhooks",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 20,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "e5b2e43394bc5e6e",
+    "doc_id": "cf-api-reference",
+    "text": "CloudFlow signs webhook payloads with HMAC-SHA256. Header: `X-CloudFlow-Signature`.\n\nVerify using your workspace webhook secret from **Settings \u2192 Webhooks**.",
+    "section": "Webhooks",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "cd14aa39aedd1cbb",
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "6ef8e8db934a54bd",
+    "doc_id": "cf-api-reference",
+    "text": "## Rate Limits\n\n| Plan | Requests/min |\n|------|----------------|\n| Free | 60 |\n| Pro | 600 |\n| Business | 3000 |\n\nRate limit headers: `X-RateLimit-Remaining`, `X-RateLimit-Reset`.",
+    "section": "Rate Limits",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 29,
+    "metadata": {
+      "title": "CloudFlow API Reference"
+    }
+  },
+  {
+    "chunk_id": "b4976f9c118893db",
+    "doc_id": "cf-api-reference",
+    "text": "| Plan | Requests/min |\n|------|----------------|\n| Free | 60 |\n| Pro | 600 |\n| Business | 3000 |\n\nRate limit headers: `X-RateLimit-Remaining`, `X-RateLimit-Reset`.",
+    "section": "Rate Limits",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\api-reference.md",
+    "updated_at": "2025-12-15",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "6ef8e8db934a54bd",
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow API Reference",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "8ea8745864f28204",
+    "doc_id": "cf-billing-faq",
+    "text": "## Introduction\n\n# CloudFlow Billing FAQ\n\n**doc_id:** cf-billing-faq  \n**updated_at:** 2025-09-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "5186c45b10a1f33d",
+    "doc_id": "cf-billing-faq",
+    "text": "# CloudFlow Billing FAQ\n\n**doc_id:** cf-billing-faq  \n**updated_at:** 2025-09-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "8ea8745864f28204",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "b82c690a7dc98d62",
+    "doc_id": "cf-billing-faq",
+    "text": "## Plans and Pricing\n\n| Plan | Price | Pipelines | Executions/mo | Support |\n|------|-------|-----------|---------------|---------|\n| Free | $0 | 5 | 1,000 | Community |\n| Pro | $49/user/mo | Unlimited | 50,000 | Email 24h |\n| Business | Custom | Unlimited | Unlimited | SLA 4h |\n\nAnnual billing saves 20%. Non-profits receive 30% discount \u2014 contact sales@cloudflow.io.",
+    "section": "Plans and Pricing",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 62,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "5891895f63d4d741",
+    "doc_id": "cf-billing-faq",
+    "text": "| Plan | Price | Pipelines | Executions/mo | Support |\n|------|-------|-----------|---------------|---------|\n| Free | $0 | 5 | 1,000 | Community |\n| Pro | $49/user/mo | Unlimited | 50,000 | Email 24h |\n| Business | Custom | Unlimited | Unlimited | SLA 4h |\n\nAnnual billing saves 20%. Non-profits receive 30% discount \u2014 contact sales@cloudflow.io.",
+    "section": "Plans and Pricing",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "b82c690a7dc98d62",
+    "token_estimate": 58,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "e3cfd78363a1057d",
+    "doc_id": "cf-billing-faq",
+    "text": "## Payment Methods\n\nWe accept Visa, Mastercard, Amex, and ACH for Business accounts. Invoices are generated on the 1st of each month.",
+    "section": "Payment Methods",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 22,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "58f8c628d4b497ca",
+    "doc_id": "cf-billing-faq",
+    "text": "We accept Visa, Mastercard, Amex, and ACH for Business accounts. Invoices are generated on the 1st of each month.",
+    "section": "Payment Methods",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "e3cfd78363a1057d",
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "05996983439c3284",
+    "doc_id": "cf-billing-faq",
+    "text": "## Upgrading and Downgrading\n\n- **Upgrade:** Immediate access to new limits; prorated charge for remainder of billing cycle.\n- **Downgrade:** Takes effect at next renewal. Excess pipelines are archived (not deleted) if above new tier limit.",
+    "section": "Upgrading and Downgrading",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 36,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "34fc831457c55c64",
+    "doc_id": "cf-billing-faq",
+    "text": "- **Upgrade:** Immediate access to new limits; prorated charge for remainder of billing cycle.\n- **Downgrade:** Takes effect at next renewal. Excess pipelines are archived (not deleted) if above new tier limit.",
+    "section": "Upgrading and Downgrading",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "05996983439c3284",
+    "token_estimate": 32,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "4b023b1392678ba3",
+    "doc_id": "cf-billing-faq",
+    "text": "## Refund Policy\n\nPro plan: 14-day money-back guarantee for first-time subscribers. Business contracts follow MSA terms.",
+    "section": "Refund Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "f33f05e3fa959abc",
+    "doc_id": "cf-billing-faq",
+    "text": "Pro plan: 14-day money-back guarantee for first-time subscribers. Business contracts follow MSA terms.",
+    "section": "Refund Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "4b023b1392678ba3",
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "73c9cac4241f1395",
+    "doc_id": "cf-billing-faq",
+    "text": "## Usage Overages (Pro)\n\nExecutions beyond 50,000/month billed at $0.002 per execution. Overage alerts sent at 80% and 100% thresholds.",
+    "section": "Usage Overages (Pro)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 20,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "c2715cd282c06bdb",
+    "doc_id": "cf-billing-faq",
+    "text": "Executions beyond 50,000/month billed at $0.002 per execution. Overage alerts sent at 80% and 100% thresholds.",
+    "section": "Usage Overages (Pro)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "73c9cac4241f1395",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "74351a92b02ab0a6",
+    "doc_id": "cf-billing-faq",
+    "text": "## Tax and Invoices\n\nVAT applied for EU customers with valid VAT ID reverse-charge where applicable. Download invoices from **Billing \u2192 Invoices**.",
+    "section": "Tax and Invoices",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 22,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "c750f8145b717d36",
+    "doc_id": "cf-billing-faq",
+    "text": "VAT applied for EU customers with valid VAT ID reverse-charge where applicable. Download invoices from **Billing \u2192 Invoices**.",
+    "section": "Tax and Invoices",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "74351a92b02ab0a6",
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "21a0795b80527c30",
+    "doc_id": "cf-billing-faq",
+    "text": "## Cancellation\n\nCancel anytime from **Billing \u2192 Subscription**. Workspace enters read-only for 30 days, then data deletion per retention policy.",
+    "section": "Cancellation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 20,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "2d9d85522a695f5e",
+    "doc_id": "cf-billing-faq",
+    "text": "Cancel anytime from **Billing \u2192 Subscription**. Workspace enters read-only for 30 days, then data deletion per retention policy.",
+    "section": "Cancellation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "21a0795b80527c30",
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "04d578cfbf382018",
+    "doc_id": "cf-billing-faq",
+    "text": "## SKU Reference\n\n- **SKU-CF-PRO-M**: Pro monthly per seat\n- **SKU-CF-PRO-A**: Pro annual per seat\n- **SKU-CF-BIZ**: Business (custom quote)\n\nFor procurement, use SKU-CF-PRO-A for standard Pro annual orders.",
+    "section": "SKU Reference",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 29,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ"
+    }
+  },
+  {
+    "chunk_id": "3ba74b14caabeae0",
+    "doc_id": "cf-billing-faq",
+    "text": "- **SKU-CF-PRO-M**: Pro monthly per seat\n- **SKU-CF-PRO-A**: Pro annual per seat\n- **SKU-CF-BIZ**: Business (custom quote)\n\nFor procurement, use SKU-CF-PRO-A for standard Pro annual orders.",
+    "section": "SKU Reference",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\billing-faq.md",
+    "updated_at": "2025-09-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "04d578cfbf382018",
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Billing FAQ",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "2cd92805b6fee89f",
+    "doc_id": "cf-getting-started",
+    "text": "## Introduction\n\n# CloudFlow Getting Started Guide\n\n**doc_id:** cf-getting-started  \n**updated_at:** 2025-11-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "57bbff41c976c5f2",
+    "doc_id": "cf-getting-started",
+    "text": "# CloudFlow Getting Started Guide\n\n**doc_id:** cf-getting-started  \n**updated_at:** 2025-11-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "2cd92805b6fee89f",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "0df47ba91940f266",
+    "doc_id": "cf-getting-started",
+    "text": "## Overview\n\nCloudFlow is an enterprise workflow automation platform. Teams use CloudFlow to design pipelines, trigger jobs, and monitor execution across cloud environments.",
+    "section": "Overview",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "8d4c6927bbe9858a",
+    "doc_id": "cf-getting-started",
+    "text": "CloudFlow is an enterprise workflow automation platform. Teams use CloudFlow to design pipelines, trigger jobs, and monitor execution across cloud environments.",
+    "section": "Overview",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "0df47ba91940f266",
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "2f63c3ac44a2e12d",
+    "doc_id": "cf-getting-started",
+    "text": "## Quick Start\n\n1. Sign up at `app.cloudflow.io` with your work email.\n2. Create a workspace (name must be unique within your organization).\n3. Install the CloudFlow CLI: `npm install -g @cloudflow/cli`\n4. Run `cf login` and paste your API key from **Settings \u2192 API Keys**.",
+    "section": "Quick Start",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 46,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "ff6f451c5493c51d",
+    "doc_id": "cf-getting-started",
+    "text": "1. Sign up at `app.cloudflow.io` with your work email.\n2. Create a workspace (name must be unique within your organization).\n3. Install the CloudFlow CLI: `npm install -g @cloudflow/cli`\n4. Run `cf login` and paste your API key from **Settings \u2192 API Keys**.",
+    "section": "Quick Start",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "2f63c3ac44a2e12d",
+    "token_estimate": 43,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "36de3cdb5e2714bc",
+    "doc_id": "cf-getting-started",
+    "text": "## First Pipeline\n\nA minimal pipeline requires a trigger and one action block:\n\n```yaml\ntrigger:\n  type: webhook\n  path: /orders/new\nactions:\n  - type: http_request\n    url: https://api.example.com/notify\n    method: POST\n```\n\nDeploy with `cf deploy pipeline.yaml`. Successful deploy returns deployment ID `DEP-XXXX`.",
+    "section": "First Pipeline",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 39,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "f99c7b24cb3b5132",
+    "doc_id": "cf-getting-started",
+    "text": "A minimal pipeline requires a trigger and one action block:\n\n```yaml\ntrigger:\n  type: webhook\n  path: /orders/new\nactions:\n  - type: http_request\n    url: https://api.example.com/notify\n    method: POST\n```\n\nDeploy with `cf deploy pipeline.yaml`. Successful deploy returns deployment ID `DEP-XXXX`.",
+    "section": "First Pipeline",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "36de3cdb5e2714bc",
+    "token_estimate": 36,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "bfc2287ee0bbfb1f",
+    "doc_id": "cf-getting-started",
+    "text": "## Workspace Limits (Free Tier)\n\n| Resource | Limit |\n|----------|-------|\n| Pipelines | 5 |\n| Executions/month | 1,000 |\n| Team members | 3 |\n| Retention | 7 days |\n\nUpgrade to Pro for unlimited pipelines and 90-day retention.",
+    "section": "Workspace Limits (Free Tier)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 42,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "fe6fbc3d305a31cd",
+    "doc_id": "cf-getting-started",
+    "text": "| Resource | Limit |\n|----------|-------|\n| Pipelines | 5 |\n| Executions/month | 1,000 |\n| Team members | 3 |\n| Retention | 7 days |\n\nUpgrade to Pro for unlimited pipelines and 90-day retention.",
+    "section": "Workspace Limits (Free Tier)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "bfc2287ee0bbfb1f",
+    "token_estimate": 37,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "5b7820656b9ebf0b",
+    "doc_id": "cf-getting-started",
+    "text": "## Support Channels\n\n- Documentation: docs.cloudflow.io\n- Community Slack: cloudflow-community.slack.com\n- Email: support@cloudflow.io (response within 24h on Business plan)",
+    "section": "Support Channels",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide"
+    }
+  },
+  {
+    "chunk_id": "2ffea401493b58f7",
+    "doc_id": "cf-getting-started",
+    "text": "- Documentation: docs.cloudflow.io\n- Community Slack: cloudflow-community.slack.com\n- Email: support@cloudflow.io (response within 24h on Business plan)",
+    "section": "Support Channels",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\getting-started.md",
+    "updated_at": "2025-11-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "5b7820656b9ebf0b",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Getting Started Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "78fc5e37534b41e9",
+    "doc_id": "cf-hr-policies",
+    "text": "## Introduction\n\n# CloudFlow HR Policies (Internal)\n\n**doc_id:** cf-hr-policies  \n**updated_at:** 2025-07-01  \n**acl_tags:** hr",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "ea1b885facfa1ee5",
+    "doc_id": "cf-hr-policies",
+    "text": "# CloudFlow HR Policies (Internal)\n\n**doc_id:** cf-hr-policies  \n**updated_at:** 2025-07-01  \n**acl_tags:** hr",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "78fc5e37534b41e9",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "61aa92534e9a5bf4",
+    "doc_id": "cf-hr-policies",
+    "text": "## Remote Work\n\nCloudFlow operates remote-first. Core collaboration hours 10 AM \u2013 3 PM ET. Two optional in-person summits per year.",
+    "section": "Remote Work",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "e874b1c09cb7624a",
+    "doc_id": "cf-hr-policies",
+    "text": "CloudFlow operates remote-first. Core collaboration hours 10 AM \u2013 3 PM ET. Two optional in-person summits per year.",
+    "section": "Remote Work",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "61aa92534e9a5bf4",
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "49eb06ecc652ba5c",
+    "doc_id": "cf-hr-policies",
+    "text": "## PTO\n\n- Unlimited PTO policy with minimum 15 days encouraged per year\n- Request via BambooHR; manager approval within 3 business days\n- No PTO accrual payout on departure (policy effective 2024-01-01)",
+    "section": "PTO",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 33,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "ba8832cf84b602b1",
+    "doc_id": "cf-hr-policies",
+    "text": "- Unlimited PTO policy with minimum 15 days encouraged per year\n- Request via BambooHR; manager approval within 3 business days\n- No PTO accrual payout on departure (policy effective 2024-01-01)",
+    "section": "PTO",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "49eb06ecc652ba5c",
+    "token_estimate": 31,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "51cec4843cb592c9",
+    "doc_id": "cf-hr-policies",
+    "text": "## Equipment Stipend\n\n$1,500 initial home office setup; $500 annual refresh. Submit receipts in Expensify under category **Home Office**.",
+    "section": "Equipment Stipend",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "39de70287a308c5e",
+    "doc_id": "cf-hr-policies",
+    "text": "$1,500 initial home office setup; $500 annual refresh. Submit receipts in Expensify under category **Home Office**.",
+    "section": "Equipment Stipend",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "51cec4843cb592c9",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "2cf47371653dbf66",
+    "doc_id": "cf-hr-policies",
+    "text": "## Parental Leave\n\n16 weeks paid primary caregiver; 8 weeks secondary. Applies after 90 days tenure.",
+    "section": "Parental Leave",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "6fc3541dcaaa3129",
+    "doc_id": "cf-hr-policies",
+    "text": "16 weeks paid primary caregiver; 8 weeks secondary. Applies after 90 days tenure.",
+    "section": "Parental Leave",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "2cf47371653dbf66",
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "0ed4695995820700",
+    "doc_id": "cf-hr-policies",
+    "text": "## Code of Conduct\n\nReport violations to hr@cloudflow.io or anonymous EthicsPoint hotline. Retaliation prohibited.",
+    "section": "Code of Conduct",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "d2f445033f72f207",
+    "doc_id": "cf-hr-policies",
+    "text": "Report violations to hr@cloudflow.io or anonymous EthicsPoint hotline. Retaliation prohibited.",
+    "section": "Code of Conduct",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "0ed4695995820700",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "77bfd8d4fe74a9f5",
+    "doc_id": "cf-hr-policies",
+    "text": "## Performance Reviews\n\nBi-annual cycle (June and December). Calibration across teams required before final ratings.",
+    "section": "Performance Reviews",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 15,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "032d27fda883c2fe",
+    "doc_id": "cf-hr-policies",
+    "text": "Bi-annual cycle (June and December). Calibration across teams required before final ratings.",
+    "section": "Performance Reviews",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "77bfd8d4fe74a9f5",
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "3d349e44e3a15155",
+    "doc_id": "cf-hr-policies",
+    "text": "## Confidentiality\n\nEmployees must not share customer data, unreleased features, or internal runbook details externally.",
+    "section": "Confidentiality",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 15,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "5e7c1af84508604c",
+    "doc_id": "cf-hr-policies",
+    "text": "Employees must not share customer data, unreleased features, or internal runbook details externally.",
+    "section": "Confidentiality",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "3d349e44e3a15155",
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "3e855411c884279d",
+    "doc_id": "cf-hr-policies",
+    "text": "## Open Roles Referral Bonus\n\n$3,000 for successful engineering hire; $1,500 for non-engineering. Paid after 90 days of hire.",
+    "section": "Open Roles Referral Bonus",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)"
+    }
+  },
+  {
+    "chunk_id": "1d422be197c1730f",
+    "doc_id": "cf-hr-policies",
+    "text": "$3,000 for successful engineering hire; $1,500 for non-engineering. Paid after 90 days of hire.",
+    "section": "Open Roles Referral Bonus",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\hr-policies.md",
+    "updated_at": "2025-07-01",
+    "acl_tags": [
+      "hr"
+    ],
+    "chunk_type": "child",
+    "parent_id": "3e855411c884279d",
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow HR Policies (Internal)",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "622cff1d97d368db",
+    "doc_id": "cf-integrations",
+    "text": "## Introduction\n\n# CloudFlow Integrations\n\n**doc_id:** cf-integrations  \n**updated_at:** 2025-12-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "2a6e793a59a7f762",
+    "doc_id": "cf-integrations",
+    "text": "# CloudFlow Integrations\n\n**doc_id:** cf-integrations  \n**updated_at:** 2025-12-01  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "622cff1d97d368db",
+    "token_estimate": 9,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "db577d91491f9666",
+    "doc_id": "cf-integrations",
+    "text": "## Native Integrations\n\n| Integration | Auth | Use Case |\n|-------------|------|----------|\n| Slack | OAuth | Notifications, slash commands |\n| GitHub | OAuth / App | Deploy on push |\n| Jira | API token | Create tickets from failures |\n| Salesforce | OAuth | Sync records |\n| Datadog | API key | Metrics and log forwarding |",
+    "section": "Native Integrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 62,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "ec0bb8863dc336c3",
+    "doc_id": "cf-integrations",
+    "text": "| Integration | Auth | Use Case |\n|-------------|------|----------|\n| Slack | OAuth | Notifications, slash commands |\n| GitHub | OAuth / App | Deploy on push |\n| Jira | API token | Create tickets from failures |\n| Salesforce | OAuth | Sync records |\n| Datadog | API key | Metrics and log forwarding |",
+    "section": "Native Integrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "db577d91491f9666",
+    "token_estimate": 59,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "8b5a4aae8574a61a",
+    "doc_id": "cf-integrations",
+    "text": "## Slack Setup\n\n1. **Integrations \u2192 Slack \u2192 Connect**\n2. Select channel for alerts\n3. Use action `slack_notify` in pipelines with `channel` and `message` fields\n\nSlash command `/cf run <pipeline>` triggers execution (Editor+ role required).",
+    "section": "Slack Setup",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 35,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "acb2562d45c955c1",
+    "doc_id": "cf-integrations",
+    "text": "1. **Integrations \u2192 Slack \u2192 Connect**\n2. Select channel for alerts\n3. Use action `slack_notify` in pipelines with `channel` and `message` fields\n\nSlash command `/cf run <pipeline>` triggers execution (Editor+ role required).",
+    "section": "Slack Setup",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "8b5a4aae8574a61a",
+    "token_estimate": 32,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "ca4a4dd187546b3b",
+    "doc_id": "cf-integrations",
+    "text": "## GitHub Actions\n\nUse official action `cloudflow/deploy@v2`:\n\n```yaml\n- uses: cloudflow/deploy@v2\n  with:\n    api-key: ${{ secrets.CF_API_KEY }}\n    pipeline: ./pipeline.yaml\n```",
+    "section": "GitHub Actions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "4e8d8fca41e20500",
+    "doc_id": "cf-integrations",
+    "text": "Use official action `cloudflow/deploy@v2`:\n\n```yaml\n- uses: cloudflow/deploy@v2\n  with:\n    api-key: ${{ secrets.CF_API_KEY }}\n    pipeline: ./pipeline.yaml\n```",
+    "section": "GitHub Actions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "ca4a4dd187546b3b",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "61957d4a5e7f5e00",
+    "doc_id": "cf-integrations",
+    "text": "## Custom HTTP Integrations\n\nAny REST API via `http_request` action. Supports OAuth2 client credentials via secrets.",
+    "section": "Custom HTTP Integrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "8b73ccabd3856483",
+    "doc_id": "cf-integrations",
+    "text": "Any REST API via `http_request` action. Supports OAuth2 client credentials via secrets.",
+    "section": "Custom HTTP Integrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "61957d4a5e7f5e00",
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "37d0e6fc91923833",
+    "doc_id": "cf-integrations",
+    "text": "## Datadog\n\nForward execution metrics automatically when integration enabled. Default metric prefix: `cloudflow.execution.*`",
+    "section": "Datadog",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "f472048b856860ef",
+    "doc_id": "cf-integrations",
+    "text": "Forward execution metrics automatically when integration enabled. Default metric prefix: `cloudflow.execution.*`",
+    "section": "Datadog",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "37d0e6fc91923833",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "2a0c870729f5d80d",
+    "doc_id": "cf-integrations",
+    "text": "## Webhook Outbound\n\nConfigure outbound webhooks for events: `execution.succeeded`, `execution.failed`, `pipeline.deployed`.\n\nPayload includes `event_id`, `timestamp`, and resource snapshot.",
+    "section": "Webhook Outbound",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "880391a6d51af7c8",
+    "doc_id": "cf-integrations",
+    "text": "Configure outbound webhooks for events: `execution.succeeded`, `execution.failed`, `pipeline.deployed`.\n\nPayload includes `event_id`, `timestamp`, and resource snapshot.",
+    "section": "Webhook Outbound",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "2a0c870729f5d80d",
+    "token_estimate": 15,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "727d6e32401cdf61",
+    "doc_id": "cf-integrations",
+    "text": "## Integration Limits\n\nFree tier: 2 active integrations. Pro: 10. Business: unlimited.",
+    "section": "Integration Limits",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "ec060751dc476fce",
+    "doc_id": "cf-integrations",
+    "text": "Free tier: 2 active integrations. Pro: 10. Business: unlimited.",
+    "section": "Integration Limits",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "727d6e32401cdf61",
+    "token_estimate": 9,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "8d9f64917e9004fa",
+    "doc_id": "cf-integrations",
+    "text": "## Deprecated: Zapier\n\nZapier integration deprecated 2025-06-01. Migrate to native webhooks or HTTP actions. See migration guide section 4.2 in release notes.",
+    "section": "Deprecated: Zapier",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 22,
+    "metadata": {
+      "title": "CloudFlow Integrations"
+    }
+  },
+  {
+    "chunk_id": "7ab016bf2df056d2",
+    "doc_id": "cf-integrations",
+    "text": "Zapier integration deprecated 2025-06-01. Migrate to native webhooks or HTTP actions. See migration guide section 4.2 in release notes.",
+    "section": "Deprecated: Zapier",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\integrations.md",
+    "updated_at": "2025-12-01",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "8d9f64917e9004fa",
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Integrations",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "aac03797d70b95d7",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Introduction\n\n# CloudFlow Internal Engineering Runbook\n\n**doc_id:** cf-eng-runbook  \n**updated_at:** 2025-12-05  \n**acl_tags:** engineering",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "327c0b909641b5a6",
+    "doc_id": "cf-eng-runbook",
+    "text": "# CloudFlow Internal Engineering Runbook\n\n**doc_id:** cf-eng-runbook  \n**updated_at:** 2025-12-05  \n**acl_tags:** engineering",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "aac03797d70b95d7",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "222787f1bfd5222a",
+    "doc_id": "cf-eng-runbook",
+    "text": "## On-Call Escalation\n\nPrimary: PagerDuty rotation `cf-platform-oncall`. Escalate to `#incidents` Slack after 15 min unresolved SEV1.\n\nSEV1 definition: > 50% execution failure rate region-wide for 5+ minutes.",
+    "section": "On-Call Escalation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 27,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "967838153884e917",
+    "doc_id": "cf-eng-runbook",
+    "text": "Primary: PagerDuty rotation `cf-platform-oncall`. Escalate to `#incidents` Slack after 15 min unresolved SEV1.\n\nSEV1 definition: > 50% execution failure rate region-wide for 5+ minutes.",
+    "section": "On-Call Escalation",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "222787f1bfd5222a",
+    "token_estimate": 24,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "dfa7786ac6f36536",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Worker Pool Saturation (ERR-EXEC-503)\n\nInternal root causes:\n1. Autoscaler lag (max 3 min) \u2014 manual scale: `kubectl scale deployment execution-workers -n prod --replicas=N`\n2. Bad deploy \u2014 check deploy hash in Grafana dashboard `CF/Workers`\n3. Downstream dependency (Redis queue backlog)\n\nCustomer-facing message: use standard troubleshooting doc; do not mention kubectl to customers.",
+    "section": "Worker Pool Saturation (ERR-EXEC-503)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 53,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "6eee315ee36ac867",
+    "doc_id": "cf-eng-runbook",
+    "text": "Internal root causes:\n1. Autoscaler lag (max 3 min) \u2014 manual scale: `kubectl scale deployment execution-workers -n prod --replicas=N`\n2. Bad deploy \u2014 check deploy hash in Grafana dashboard `CF/Workers`\n3. Downstream dependency (Redis queue backlog)\n\nCustomer-facing message: use standard troubleshooting doc; do not mention kubectl to customers.",
+    "section": "Worker Pool Saturation (ERR-EXEC-503)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "dfa7786ac6f36536",
+    "token_estimate": 48,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "11148a5316a710c3",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Database Migrations\n\nRun via `flyway migrate` in maintenance window. Rollback scripts required for all DDL changes.",
+    "section": "Database Migrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 17,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "d3d1d9b15fe095da",
+    "doc_id": "cf-eng-runbook",
+    "text": "Run via `flyway migrate` in maintenance window. Rollback scripts required for all DDL changes.",
+    "section": "Database Migrations",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "11148a5316a710c3",
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "3397196b307b2690",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Feature Flags\n\nLaunchDarkly project `cloudflow`. Flag `dedicated-workers-preview` gates Business preview feature.",
+    "section": "Feature Flags",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "f2ac9d02ccc6d185",
+    "doc_id": "cf-eng-runbook",
+    "text": "LaunchDarkly project `cloudflow`. Flag `dedicated-workers-preview` gates Business preview feature.",
+    "section": "Feature Flags",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "3397196b307b2690",
+    "token_estimate": 9,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "6808c0da6b727e4b",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Staging vs Production Keys\n\n`cf_test_*` keys only work on staging API. Never use production keys in CI for integration tests \u2014 use ephemeral test workspaces.",
+    "section": "Staging vs Production Keys",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "202b6cc675f0e959",
+    "doc_id": "cf-eng-runbook",
+    "text": "`cf_test_*` keys only work on staging API. Never use production keys in CI for integration tests \u2014 use ephemeral test workspaces.",
+    "section": "Staging vs Production Keys",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "6808c0da6b727e4b",
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "fdbb9b71ea3c944d",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Internal API\n\n`https://api-internal.cloudflow.io` \u2014 requires mTLS and VPN. Not documented externally.",
+    "section": "Internal API",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "42db69f6001a5c53",
+    "doc_id": "cf-eng-runbook",
+    "text": "`https://api-internal.cloudflow.io` \u2014 requires mTLS and VPN. Not documented externally.",
+    "section": "Internal API",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "fdbb9b71ea3c944d",
+    "token_estimate": 9,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "a95668a9ae6646ec",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Deployment Checklist\n\n1. Canary 5% traffic for 30 min\n2. Error rate delta < 0.1%\n3. Roll forward or rollback via Argo CD",
+    "section": "Deployment Checklist",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 24,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "437f20299fdbcb13",
+    "doc_id": "cf-eng-runbook",
+    "text": "1. Canary 5% traffic for 30 min\n2. Error rate delta < 0.1%\n3. Roll forward or rollback via Argo CD",
+    "section": "Deployment Checklist",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "a95668a9ae6646ec",
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "eaddede852fcac28",
+    "doc_id": "cf-eng-runbook",
+    "text": "## Incident Postmortems\n\nTemplate in Confluence `ENG/Postmortems`. Required within 5 business days for SEV1/SEV2.",
+    "section": "Incident Postmortems",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook"
+    }
+  },
+  {
+    "chunk_id": "baa748c126cbd2a5",
+    "doc_id": "cf-eng-runbook",
+    "text": "Template in Confluence `ENG/Postmortems`. Required within 5 business days for SEV1/SEV2.",
+    "section": "Incident Postmortems",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\internal-engineering.md",
+    "updated_at": "2025-12-05",
+    "acl_tags": [
+      "engineering"
+    ],
+    "chunk_type": "child",
+    "parent_id": "eaddede852fcac28",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Internal Engineering Runbook",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "8192cb467cd55125",
+    "doc_id": "cf-release-notes",
+    "text": "## Introduction\n\n# CloudFlow Release Notes\n\n**doc_id:** cf-release-notes  \n**updated_at:** 2025-12-10  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "76787e3f1e0e36eb",
+    "doc_id": "cf-release-notes",
+    "text": "# CloudFlow Release Notes\n\n**doc_id:** cf-release-notes  \n**updated_at:** 2025-12-10  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "8192cb467cd55125",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "d95f287a3dff5e67",
+    "doc_id": "cf-release-notes",
+    "text": "## v2.8.0 (2025-12-10)\n\n- **Dedicated Workers** preview for Business customers\n- Improved ERR-EXEC-503 handling with automatic regional failover\n- New action type: `branch` for conditional paths\n- Breaking: webhook signature header renamed from `X-CF-Signature` to `X-CloudFlow-Signature` (old header supported until 2026-03-01)",
+    "section": "v2.8.0 (2025-12-10)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 41,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "5f8458bca16f62cf",
+    "doc_id": "cf-release-notes",
+    "text": "- **Dedicated Workers** preview for Business customers\n- Improved ERR-EXEC-503 handling with automatic regional failover\n- New action type: `branch` for conditional paths\n- Breaking: webhook signature header renamed from `X-CF-Signature` to `X-CloudFlow-Signature` (old header supported until 2026-03-01)",
+    "section": "v2.8.0 (2025-12-10)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "d95f287a3dff5e67",
+    "token_estimate": 38,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "4b55d360b6c88277",
+    "doc_id": "cf-release-notes",
+    "text": "## v2.7.2 (2025-11-01)\n\n- Free tier execution limit increased from 500 to 1,000/month\n- CLI `cf validate` adds schema hints for ERR-PIPE-422 errors",
+    "section": "v2.7.2 (2025-11-01)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "b4d23c144526593d",
+    "doc_id": "cf-release-notes",
+    "text": "- Free tier execution limit increased from 500 to 1,000/month\n- CLI `cf validate` adds schema hints for ERR-PIPE-422 errors",
+    "section": "v2.7.2 (2025-11-01)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "4b55d360b6c88277",
+    "token_estimate": 20,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "d9bb6bd709a3c21d",
+    "doc_id": "cf-release-notes",
+    "text": "## v2.7.0 (2025-10-15)\n\n- EU data residency (eu-west-1) GA for Business\n- Audit log export API",
+    "section": "v2.7.0 (2025-10-15)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "8fda833dac856db4",
+    "doc_id": "cf-release-notes",
+    "text": "- EU data residency (eu-west-1) GA for Business\n- Audit log export API",
+    "section": "v2.7.0 (2025-10-15)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "d9bb6bd709a3c21d",
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "0f593d991a9d6ec8",
+    "doc_id": "cf-release-notes",
+    "text": "## v2.6.0 (2025-09-01)\n\n- SAML SSO for Pro plan\n- Overage billing for Pro executions",
+    "section": "v2.6.0 (2025-09-01)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 15,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "28a4209caf2af0df",
+    "doc_id": "cf-release-notes",
+    "text": "- SAML SSO for Pro plan\n- Overage billing for Pro executions",
+    "section": "v2.6.0 (2025-09-01)",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "0f593d991a9d6ec8",
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "af311f735660b5fb",
+    "doc_id": "cf-release-notes",
+    "text": "## Known Issues\n\n- **KI-2847**: Pipeline editor slow with > 50 blocks (fix planned v2.8.1)\n- **KI-2901**: Slack slash command delay up to 10s in ap-southeast-1",
+    "section": "Known Issues",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "d13c33b075035cb1",
+    "doc_id": "cf-release-notes",
+    "text": "- **KI-2847**: Pipeline editor slow with > 50 blocks (fix planned v2.8.1)\n- **KI-2901**: Slack slash command delay up to 10s in ap-southeast-1",
+    "section": "Known Issues",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "af311f735660b5fb",
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "5503a471e92fde96",
+    "doc_id": "cf-release-notes",
+    "text": "## Deprecation Notice\n\nAPI v1 sunset: 2026-06-30. Migrate to `/v2` endpoints. v1 returns `Deprecation` header since 2025-01-01.",
+    "section": "Deprecation Notice",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 17,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "896c35726f10a30e",
+    "doc_id": "cf-release-notes",
+    "text": "API v1 sunset: 2026-06-30. Migrate to `/v2` endpoints. v1 returns `Deprecation` header since 2025-01-01.",
+    "section": "Deprecation Notice",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "5503a471e92fde96",
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "515ac8dbd38906e8",
+    "doc_id": "cf-release-notes",
+    "text": "## Version Support Policy\n\nCurrent version plus previous minor supported with security patches. Upgrade within 90 days of major release for continued support.",
+    "section": "Version Support Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Release Notes"
+    }
+  },
+  {
+    "chunk_id": "23012bb2ec4c53d4",
+    "doc_id": "cf-release-notes",
+    "text": "Current version plus previous minor supported with security patches. Upgrade within 90 days of major release for continued support.",
+    "section": "Version Support Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\release-notes.md",
+    "updated_at": "2025-12-10",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "515ac8dbd38906e8",
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Release Notes",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "7373e0ed3a188698",
+    "doc_id": "cf-security",
+    "text": "## Introduction\n\n# CloudFlow Security and Compliance\n\n**doc_id:** cf-security  \n**updated_at:** 2025-11-20  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 13,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "3677eaeb93d7f879",
+    "doc_id": "cf-security",
+    "text": "# CloudFlow Security and Compliance\n\n**doc_id:** cf-security  \n**updated_at:** 2025-11-20  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "7373e0ed3a188698",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "63e36cb2560c9139",
+    "doc_id": "cf-security",
+    "text": "## Certifications\n\nCloudFlow maintains SOC 2 Type II and ISO 27001 certifications. Reports available to Business customers under NDA.",
+    "section": "Certifications",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "ff31db23cd37f85d",
+    "doc_id": "cf-security",
+    "text": "CloudFlow maintains SOC 2 Type II and ISO 27001 certifications. Reports available to Business customers under NDA.",
+    "section": "Certifications",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "63e36cb2560c9139",
+    "token_estimate": 17,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "32fbe5adbb096149",
+    "doc_id": "cf-security",
+    "text": "## Data Residency\n\nDefault region: US (us-east-1). EU data residency available on Business plan (eu-west-1). Data does not leave selected region except for encrypted backups in paired DR region.",
+    "section": "Data Residency",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 29,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "a18effcdaa98fc33",
+    "doc_id": "cf-security",
+    "text": "Default region: US (us-east-1). EU data residency available on Business plan (eu-west-1). Data does not leave selected region except for encrypted backups in paired DR region.",
+    "section": "Data Residency",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "32fbe5adbb096149",
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "b06cd26a375eedc2",
+    "doc_id": "cf-security",
+    "text": "## Encryption\n\n- At rest: AES-256\n- In transit: TLS 1.2+\n- Customer-managed keys (CMK) via AWS KMS on Business plan",
+    "section": "Encryption",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "40d849a5b2f2538a",
+    "doc_id": "cf-security",
+    "text": "- At rest: AES-256\n- In transit: TLS 1.2+\n- Customer-managed keys (CMK) via AWS KMS on Business plan",
+    "section": "Encryption",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "b06cd26a375eedc2",
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "a95c0c940f8b2aad",
+    "doc_id": "cf-security",
+    "text": "## Access Control\n\nRole-based access within workspace:\n- **Viewer**: read pipelines and logs\n- **Editor**: deploy and trigger\n- **Admin**: billing, API keys, member management\n\nSSO via SAML 2.0 and OIDC on Pro and Business. SCIM provisioning on Business only.",
+    "section": "Access Control",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 40,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "560d9538f8c08624",
+    "doc_id": "cf-security",
+    "text": "Role-based access within workspace:\n- **Viewer**: read pipelines and logs\n- **Editor**: deploy and trigger\n- **Admin**: billing, API keys, member management\n\nSSO via SAML 2.0 and OIDC on Pro and Business. SCIM provisioning on Business only.",
+    "section": "Access Control",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "a95c0c940f8b2aad",
+    "token_estimate": 37,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "1d3d040545dc0f85",
+    "doc_id": "cf-security",
+    "text": "## Audit Logs\n\nAdmin actions logged for 1 year (Business). Export via `GET /audit-logs` or SIEM integration (Splunk, Datadog).",
+    "section": "Audit Logs",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 19,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "94f1366fbc010e7f",
+    "doc_id": "cf-security",
+    "text": "Admin actions logged for 1 year (Business). Export via `GET /audit-logs` or SIEM integration (Splunk, Datadog).",
+    "section": "Audit Logs",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "1d3d040545dc0f85",
+    "token_estimate": 16,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "01946a6876f21624",
+    "doc_id": "cf-security",
+    "text": "## Vulnerability Disclosure\n\nReport security issues to security@cloudflow.io. Bug bounty program for critical findings.",
+    "section": "Vulnerability Disclosure",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 14,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "7abab2ab46522df7",
+    "doc_id": "cf-security",
+    "text": "Report security issues to security@cloudflow.io. Bug bounty program for critical findings.",
+    "section": "Vulnerability Disclosure",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "01946a6876f21624",
+    "token_estimate": 11,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "7d3e8067a999d200",
+    "doc_id": "cf-security",
+    "text": "## PII Handling\n\nCloudFlow is not a data processor for end-user PII by default. If pipelines process PII, enable **Data Classification** tags and sign DPA addendum.",
+    "section": "PII Handling",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 26,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "bc3b969215755fb5",
+    "doc_id": "cf-security",
+    "text": "CloudFlow is not a data processor for end-user PII by default. If pipelines process PII, enable **Data Classification** tags and sign DPA addendum.",
+    "section": "PII Handling",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "7d3e8067a999d200",
+    "token_estimate": 23,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "a7dbbc20ee15dd6c",
+    "doc_id": "cf-security",
+    "text": "## Password Policy\n\nMinimum 12 characters, breach list check enabled. MFA required for Admin role on Business; recommended on all plans.",
+    "section": "Password Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 21,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance"
+    }
+  },
+  {
+    "chunk_id": "bccceb8181bd6536",
+    "doc_id": "cf-security",
+    "text": "Minimum 12 characters, breach list check enabled. MFA required for Admin role on Business; recommended on all plans.",
+    "section": "Password Policy",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\security-compliance.md",
+    "updated_at": "2025-11-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "a7dbbc20ee15dd6c",
+    "token_estimate": 18,
+    "metadata": {
+      "title": "CloudFlow Security and Compliance",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "d28e513247ea5193",
+    "doc_id": "cf-troubleshooting",
+    "text": "## Introduction\n\n# CloudFlow Troubleshooting Guide\n\n**doc_id:** cf-troubleshooting  \n**updated_at:** 2025-10-20  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 12,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide"
+    }
+  },
+  {
+    "chunk_id": "49072e1ff6c69545",
+    "doc_id": "cf-troubleshooting",
+    "text": "# CloudFlow Troubleshooting Guide\n\n**doc_id:** cf-troubleshooting  \n**updated_at:** 2025-10-20  \n**acl_tags:** public",
+    "section": "Introduction",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "d28e513247ea5193",
+    "token_estimate": 10,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "06af705e8db3586f",
+    "doc_id": "cf-troubleshooting",
+    "text": "## Common Errors\n\n### ERR-AUTH-401: Authentication Failed\n\n**Cause:** Expired API key, wrong environment (staging key on production), or missing Bearer prefix.\n\n**Fix:**\n1. Regenerate key in Settings \u2192 API Keys.\n2. Ensure header format: `Authorization: Bearer cf_live_...`\n3. Keys starting with `cf_test_` only work on `api.staging.cloudflow.io`.\n\n### ERR-PIPE-422: Invalid Pipeline Schema\n\n**Cause:** Pipeline YAML missing required `trigger` or `actions` block, or unsupported action type.\n\n**Fix:** Validate locally with `cf validate pipeline.yaml`. Supported action types: `http_request`, `transform`, `delay`, `branch`, `slack_notify`.\n\n### ERR-EXEC-503: Worker Pool Saturated\n\n**Cause:** High concurrent execution load in your region (us-east-1 most affected 9\u201311 AM ET).\n\n**Fix:** Retry with backoff. For critical workloads, enable **Dedicated Workers** (Business plan) or spread triggers across time windows.\n\n### ERR-WEBHOOK-408: Signature Verification Failed\n\n**Cause:** Clock skew > 5 minutes or wrong webhook secret.\n\n**Fix:** Sync server time via NTP. Re-copy webhook secret; do not use API key as webhook secret.",
+    "section": "Common Errors",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 148,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide"
+    }
+  },
+  {
+    "chunk_id": "adaeaf19e71c35aa",
+    "doc_id": "cf-troubleshooting",
+    "text": "### ERR-AUTH-401: Authentication Failed\n\n**Cause:** Expired API key, wrong environment (staging key on production), or missing Bearer prefix.\n\n**Fix:**\n1. Regenerate key in Settings \u2192 API Keys.\n2. Ensure header format: `Authorization: Bearer cf_live_...`\n3. Keys starting with `cf_test_` only work on `api.staging.cloudflow.io`.\n\n### ERR-PIPE-422: Invalid Pipeline Schema\n\n**Cause:** Pipeline YAML missing required `trigger` or `actions` block, or unsupported action type.\n\n**Fix:** Validate locally with `cf validate pipeline.yaml`. Supported action types: `http_request`, `transform`, `delay`, `branch`, `slack_notify`.\n\n### ERR-EXEC-503: Worker Pool Saturated\n\n**Cause:** High concurrent execution load in your region (us-east-1 most affected 9\u201311 AM ET).\n\n**Fix:** Retry with backoff. For critical workloads, enable **Dedicated Workers** (Business plan) or spread triggers across time windows.\n\n### ERR-WEBHOOK-408: Signature Verification Failed\n\n**Cause:** Clock skew > 5 minutes or wrong webhook secret.\n\n**Fix:** Sync server time via NTP. Re-copy webhook secret; do not use API key as webhook secret.",
+    "section": "Common Errors",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "06af705e8db3586f",
+    "token_estimate": 145,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "43d7e0fae8bdead8",
+    "doc_id": "cf-troubleshooting",
+    "text": "## Pipeline Not Triggering\n\nChecklist:\n1. Pipeline status must be `active` (not `draft` or `archived`).\n2. Webhook path must match exactly (case-sensitive).\n3. IP allowlist: if enabled, caller IP must be in list.\n4. Review **Execution Logs** for silent filter rules on trigger payload.",
+    "section": "Pipeline Not Triggering",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 44,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide"
+    }
+  },
+  {
+    "chunk_id": "cd459ca097a35987",
+    "doc_id": "cf-troubleshooting",
+    "text": "Checklist:\n1. Pipeline status must be `active` (not `draft` or `archived`).\n2. Webhook path must match exactly (case-sensitive).\n3. IP allowlist: if enabled, caller IP must be in list.\n4. Review **Execution Logs** for silent filter rules on trigger payload.",
+    "section": "Pipeline Not Triggering",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "43d7e0fae8bdead8",
+    "token_estimate": 40,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "b5fd4ad368fce82e",
+    "doc_id": "cf-troubleshooting",
+    "text": "## Slow Executions\n\nMedian execution time target: < 2s for HTTP actions. Delays above 30s often indicate:\n- Downstream API timeout (default 10s, configurable per action)\n- Cold start on first execution after 15 min idle (Free/Pro tiers)\n\nEnable **Keep Warm** on Pro+ to reduce cold starts.",
+    "section": "Slow Executions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 47,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide"
+    }
+  },
+  {
+    "chunk_id": "a29ba17858bcc9ff",
+    "doc_id": "cf-troubleshooting",
+    "text": "Median execution time target: < 2s for HTTP actions. Delays above 30s often indicate:\n- Downstream API timeout (default 10s, configurable per action)\n- Cold start on first execution after 15 min idle (Free/Pro tiers)\n\nEnable **Keep Warm** on Pro+ to reduce cold starts.",
+    "section": "Slow Executions",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "b5fd4ad368fce82e",
+    "token_estimate": 44,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide",
+      "child_index": 0
+    }
+  },
+  {
+    "chunk_id": "40683cb7afb92994",
+    "doc_id": "cf-troubleshooting",
+    "text": "## Data Retention Issues\n\nFree tier retains logs 7 days. If executions disappear, check workspace billing status \u2014 past-due accounts enter read-only mode and purge after 14 days.",
+    "section": "Data Retention Issues",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "parent",
+    "parent_id": null,
+    "token_estimate": 28,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide"
+    }
+  },
+  {
+    "chunk_id": "3b1f4bf02cb4764e",
+    "doc_id": "cf-troubleshooting",
+    "text": "Free tier retains logs 7 days. If executions disappear, check workspace billing status \u2014 past-due accounts enter read-only mode and purge after 14 days.",
+    "section": "Data Retention Issues",
+    "source_path": "C:\\Users\\Admin\\Pictures\\test\\rag-demo\\data\\corpus\\troubleshooting.md",
+    "updated_at": "2025-10-20",
+    "acl_tags": [
+      "public"
+    ],
+    "chunk_type": "child",
+    "parent_id": "40683cb7afb92994",
+    "token_estimate": 24,
+    "metadata": {
+      "title": "CloudFlow Troubleshooting Guide",
+      "child_index": 0
+    }
+  }
+]
