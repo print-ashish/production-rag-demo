@@ -34,19 +34,7 @@ class HybridRetriever:
         top_k: int,
         user_acl: list[str] | None = None,
     ) -> list[tuple[str, float]]:
-        if self.index.embeddings is None:
-            return []
-
-        eligible = set(self._eligible_indices(user_acl))
-        query_emb = self.index.embed_query(query)
-        scores = self.index.embeddings @ query_emb
-
-        ranked = sorted(
-            [(i, float(scores[i])) for i in eligible],
-            key=lambda x: x[1],
-            reverse=True,
-        )[:top_k]
-        return [(self.index._child_chunks[i].chunk_id, score) for i, score in ranked]
+        return self.index.dense_search(query, top_k, user_acl=user_acl)
 
     def sparse_search(
         self,

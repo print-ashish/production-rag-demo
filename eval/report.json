@@ -1,9 +1,9 @@
 {
   "vector_only": {
-    "context_recall": 0.825,
-    "context_precision": 0.3104,
-    "refusal_accuracy": 0.95,
-    "avg_confidence": 0.6323,
+    "context_recall": 0.9,
+    "context_precision": 0.315,
+    "refusal_accuracy": 0.775,
+    "avg_confidence": 0.6726,
     "avg_latency_ms": 0.0,
     "total": 40
   },
@@ -16,11 +16,11 @@
     "total": 40
   },
   "hybrid_rerank": {
-    "context_recall": 0.825,
-    "context_precision": 0.2938,
-    "refusal_accuracy": 0.95,
-    "avg_confidence": 0.6343,
-    "avg_latency_ms": 15.76,
+    "context_recall": 0.9,
+    "context_precision": 0.3096,
+    "refusal_accuracy": 0.775,
+    "avg_confidence": 0.6726,
+    "avg_latency_ms": 2664.24,
     "total": 40
   }
 }

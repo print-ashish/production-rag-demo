@@ -14,7 +14,7 @@ class Settings(BaseSettings):
     logs_dir: Path = project_root / "data" / "logs"
 
     embedding_model: str = "all-MiniLM-L6-v2"
-    reranker_model: str = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+    reranker_model: str = "Xenova/ms-marco-MiniLM-L-6-v2"
     chunk_size: int = 512
     chunk_overlap: int = 64
     parent_chunk_size: int = 1500
@@ -23,6 +23,9 @@ class Settings(BaseSettings):
     final_top_k: int = 5
     rrf_k: int = 60
     refusal_threshold: float = 0.35
+
+    # Vector DB (ChromaDB) — ephemeral=True keeps vectors in RAM only
+    vector_db_ephemeral: bool = False
 
     # Groq + LangChain
     groq_api_key: str | None = None

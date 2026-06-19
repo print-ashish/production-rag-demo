@@ -33,13 +33,14 @@ flowchart LR
 |---------|----------------|
 | Structure-aware chunking | Parent (section) + child (512-token) chunks |
 | Rich metadata | `doc_id`, `section`, `updated_at`, `acl_tags` |
-| Hybrid retrieval | Dense embeddings + BM25 fused via RRF |
+| Hybrid retrieval | Dense embeddings (ChromaDB) + BM25 fused via RRF |
 | Reranking | Cross-encoder (`ms-marco-MiniLM-L-6-v2`) |
 | Citations | Inline `[doc_id: section]` with scores in UI |
 | Refusal gate | Low rerank confidence → graceful "I don't know" |
 | Follow-up queries | Conversation memory + query rewriting |
 | ACL filtering | Restrict docs by `engineering`, `hr`, `public` tags |
 | Evaluation | 40-question golden set, before/after mode comparison |
+| Vector DB | ChromaDB — persistent (`data/index/chroma`) or in-memory (`VECTOR_DB_EPHEMERAL=true`) |
 | Observability | Per-request JSONL logs in `data/logs/` |
 
 ## Quick Start
@@ -129,12 +130,22 @@ rag-demo/
 | `LLM_MODEL` | `llama-3.3-70b-versatile` | Groq model name |
 | `USE_MOCK_LLM` | `false` | Extractive fallback without Groq |
 | `REFUSAL_THRESHOLD` | `0.35` | Min confidence to answer |
-| `EMBEDDING_MODEL` | `all-MiniLM-L6-v2` | Sentence-transformers model |
+| `VECTOR_DB_EPHEMERAL` | `false` | `true` = Chroma in RAM only; `false` = persist under `data/index/chroma` |
+| `EMBEDDING_MODEL` | `all-MiniLM-L6-v2` | fastembed model (via embedder fallback) |
 | `RERANKER_MODEL` | `cross-encoder/ms-marco-MiniLM-L-6-v2` | Reranker model |
+
+## Vector DB (ChromaDB)
+
+Dense vectors are stored in **ChromaDB** instead of raw NumPy files:
+
+- **Persistent (default):** `data/index/chroma/` — survives restarts
+- **In-memory:** set `VECTOR_DB_EPHEMERAL=true` in `.env` — vectors live in RAM only (rebuilt from `embeddings.npy` on load)
+
+ACL metadata (`acl_public`, `acl_engineering`, `acl_hr`) is stored on each vector so Chroma can filter at query time.
 
 ## Future Work
 
-- Migrate vector store to Qdrant (docker-compose included)
+- Optional Qdrant migration for larger scale (docker-compose included)
 - RAGAS LLM-based faithfulness metrics with Groq
 - Incremental re-index webhook on doc updates
 - Query router (factual vs comparison vs summarization)

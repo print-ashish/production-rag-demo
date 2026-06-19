@@ -46,7 +46,14 @@ class AskResponse(BaseModel):
 
 @app.get("/health")
 def health():
-    return {"status": "ok", "chunks_indexed": len(_service.index.chunks) if _service else 0}
+    if not _service:
+        return {"status": "ok", "chunks_indexed": 0, "vectors_in_chroma": 0}
+    return {
+        "status": "ok",
+        "chunks_indexed": len(_service.index.chunks),
+        "vectors_in_chroma": _service.index.vector_store.count,
+        "vector_db": "chroma-ephemeral" if settings.vector_db_ephemeral else "chroma-persistent",
+    }
 
 
 @app.post("/ask", response_model=AskResponse)
